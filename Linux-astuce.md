@@ -7,7 +7,7 @@ printenv
 export
 ```
 
-# id
+## id
 
 * id sur l'utilisateur
 
@@ -42,13 +42,38 @@ head -n [noligne] [nomfichier] | tail -n 1
 sed '4,7 d' test.txt
 ```
 
-Linux
-	//voir les process
-		top
-	kill pid
-	find . machin
-	chmod g+w  (ceci ajoute le w a group)  (ugo = user group o)
-	diff deux fichier
+## petit truc
+
+* voir les process
+
+```
+top
+```
+
+* tuer un process
+
+```
+kill pid
+```
+
+* chercher
+
+```
+find . machin
+```
+* changer les permissions  (ceci ajoute le w a group)  (ugo = user group o)
+```
+chmod g+w
+```
+
+* différence entre deux fichiers
+
+```
+diff file1 file2
+```
 	
-	tail live
-	tail -f /path/thefile.log
+* voir un log live s'appender
+
+```
+tail -f /path/thefile.log
+```
