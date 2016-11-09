@@ -53,11 +53,6 @@ top
 kill pid
 ```
 
-* chercher
-
-```
-find --name machin
-```
 * changer les permissions  (ceci ajoute le w a group)  (ugo = user group o)
 ```
 chmod g+w
@@ -73,6 +68,14 @@ diff file1 file2
 
 ```
 tail -f /path/thefile.log
+```
+
+# Recherche
+
+* chercher
+
+```
+find --name machin
 ```
 
 * chercher dans un fichier
