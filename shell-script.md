@@ -49,6 +49,19 @@ fi
 
 ```
 
+* string comparaison
+
+Sourcesystem="ABC"
+
+```bash
+
+if [ "$Sourcesystem" -eq 'XYZ' ]; then 
+    echo "Sourcesystem Matched" 
+else
+    echo "Sourcesystem is NOT Matched $Sourcesystem"  
+fi;
+```
+
 # Error code
 
 Quand vous retourné un code d'erreur
@@ -125,3 +138,12 @@ result=$(cat file.txt)
 # Valider les permissions
 
 [reference](http://unix.stackexchange.com/questions/97644/how-to-inspect-group-permissions-of-a-file)
+
+```bash
+result=$(stat -c "%a" $1)
+if [ "$result" -eq "700" ]; then
+    echo "yes"
+else
+    echo "no"
+fi
+```
