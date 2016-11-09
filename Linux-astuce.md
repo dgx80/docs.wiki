@@ -17,7 +17,7 @@ id root
 
 * copier remote server to local machine, rouler cette commande de votre poste
 ```
-scp test.dev.progi.com:/home/www/progirepair/app/logs/test.log /c/web/progirepair/app/logs/test.log
+scp blabla.hostname.com:/var/www/mon_site/test.log /c/web/mon_site/test.log
 ````
 
 * pour se promener dans un gros fichier utiliser la commande, ca s'utilise comme vim
