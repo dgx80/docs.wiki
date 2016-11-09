@@ -1,4 +1,4 @@
-# Astuce Linux
+# Environment
 
 * ses variables d'environment
 
@@ -14,6 +14,8 @@ id
 id www-data
 id root
 ````
+
+# Divers
 
 * copier remote server to local machine, rouler cette commande de votre poste
 ```
@@ -34,12 +36,20 @@ less
 head -n [noligne] [nomfichier] | tail -n 1
 ```
 
+* voir un log live s'appender
+
+```
+tail -f /path/thefile.log
+```
+
 * fonction pour appliquer des action sur des ligne [réference](https://openclassrooms.com/courses/la-commande-sed)
 
 ```bash
 #* delete de 4 a 7
 sed '4,7 d' test.txt
 ```
+
+# Processus
 
 * voir les process
 
@@ -53,10 +63,14 @@ top
 kill pid
 ```
 
+# Permissions
+
 * changer les permissions  (ceci ajoute le w a group)  (ugo = user group o)
 ```
 chmod g+w
 ```
+
+# Diff
 
 * différence entre deux fichiers
 
@@ -64,11 +78,6 @@ chmod g+w
 diff file1 file2
 ```
 	
-* voir un log live s'appender
-
-```
-tail -f /path/thefile.log
-```
 
 # Recherche
 
