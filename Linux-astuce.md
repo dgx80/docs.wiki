@@ -74,3 +74,9 @@ diff file1 file2
 ```
 tail -f /path/thefile.log
 ```
+
+* chercher dans un fichier
+
+```bash
+grep 'word' filename
+```
