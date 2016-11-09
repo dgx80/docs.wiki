@@ -56,7 +56,7 @@ kill pid
 * chercher
 
 ```
-find . machin
+find --name machin
 ```
 * changer les permissions  (ceci ajoute le w a group)  (ugo = user group o)
 ```
