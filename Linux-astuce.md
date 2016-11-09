@@ -82,3 +82,17 @@ grep 'word' filename
 //recurcif
 grep -ir 'my_word' /home/www/my_site/app/config/
 ```
+
+# Cron
+
+* pour les cron process aller dans:     [reference](http://crontab.guru/)
+
+```bash
+cd /etc/cron.d 
+```
+
+* edit les crontab
+
+```bash
+sudo crontab -e
+```
