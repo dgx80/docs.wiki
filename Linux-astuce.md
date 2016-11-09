@@ -80,6 +80,9 @@ kill pid
 chmod g+w
 ```
 
+* output permission
+stat -c "%a" /etc/cron.d/file
+
 # Diff
 
 * différence entre deux fichiers
