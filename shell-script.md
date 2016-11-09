@@ -55,12 +55,14 @@ Sourcesystem="ABC"
 
 ```bash
 
-if [ "$Sourcesystem" -eq 'XYZ' ]; then 
+if [ "$Sourcesystem" = 'XYZ' ]; then 
     echo "Sourcesystem Matched" 
 else
     echo "Sourcesystem is NOT Matched $Sourcesystem"  
 fi;
 ```
+
+-eq use for integer
 
 # Error code
 
