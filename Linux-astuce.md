@@ -2,7 +2,7 @@
 
 * ses variables d'environment
 
-```
+```bash
 printenv
 export
 ```
