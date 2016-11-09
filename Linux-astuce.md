@@ -102,6 +102,11 @@ grep -ir 'my_word' /home/www/my_site/app/config/
 ```bash
 cd /etc/cron.d 
 ```
+* consulter les spool
+
+```bash
+cd /var/spool
+```
 
 * edit les crontab
 
@@ -111,3 +116,4 @@ sudo crontab -e
 #www-data
 sudo crontab -u www-data -e
 ```
+
