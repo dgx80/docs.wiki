@@ -104,7 +104,6 @@ echo "normal message"
 info "success message"
 
 ```
-![image](/uploads/0159a1417362e49589823c23b0d6b396/image.png)
 
 # Include script
 
@@ -114,3 +113,15 @@ info "success message"
 #include this script
 . ./library.sh
 ```
+
+# Variable
+
+* affecter le resultat d'un commande dans une variable
+
+```bash
+result=$(cat file.txt)
+```
+
+# Valider les permissions
+
+[reference](http://unix.stackexchange.com/questions/97644/how-to-inspect-group-permissions-of-a-file)
