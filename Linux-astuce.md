@@ -1,3 +1,13 @@
+# Output
+
+```bash
+#output with newline
+echo "string"
+#output without newline
+echo -n "string"
+
+```
+
 # Environment
 
 * ses variables d'environment
