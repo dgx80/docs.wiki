@@ -79,4 +79,6 @@ tail -f /path/thefile.log
 
 ```bash
 grep 'word' filename
+//recurcif
+grep -ir 'my_word' /home/www/my_site/app/config/
 ```
