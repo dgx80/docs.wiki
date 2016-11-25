@@ -130,3 +130,8 @@ sudo crontab -e
 sudo crontab -u www-data -e
 ```
 
+# Current file openned
+
+```bash
+lsof
+```
