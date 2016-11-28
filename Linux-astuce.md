@@ -135,3 +135,9 @@ sudo crontab -u www-data -e
 ```bash
 lsof
 ```
+
+# sudoers
+
+```bash
+sudo visudo
+```
