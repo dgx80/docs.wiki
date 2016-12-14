@@ -1,6 +1,7 @@
 # Bon site
 
 https://www.tutorialspoint.com/unix/if-fi-statement.htm
+[site francais pour le bash(]https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/afficher-et-manipuler-des-variables)
 
 # Header
 
