@@ -97,7 +97,7 @@ diff file1 file2
 * chercher
 
 ```
-find --name machin
+find -name machin
 ```
 
 * chercher dans un fichier
