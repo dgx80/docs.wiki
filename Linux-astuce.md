@@ -141,3 +141,13 @@ lsof
 ```bash
 sudo visudo
 ```
+
+# Ip
+
+```bash
+host ip or hotname
+```
+
+```bash
+dig ip or hostname
+```
