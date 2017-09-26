@@ -151,3 +151,11 @@ host ip or hotname
 ```bash
 dig ip or hostname
 ```
+
+# WhereIs
+
+pour trouver le path d'une commande
+
+```bash
+whereis java
+```
