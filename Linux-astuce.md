@@ -160,7 +160,7 @@ pour trouver le path d'une commande
 whereis java
 ```
 
-## Afficher nom de la branche Git  (comme dans GitBash)
+# Afficher nom de la branche Git  (comme dans GitBash)
 
 [reference web](http://askubuntu.com/questions/730754/how-do-i-show-the-git-branch-with-colours-in-bash-prompt)
 
