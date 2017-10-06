@@ -159,3 +159,16 @@ pour trouver le path d'une commande
 ```bash
 whereis java
 ```
+
+## Afficher nom de la branche Git  (comme dans GitBash)
+
+[reference web](http://askubuntu.com/questions/730754/how-do-i-show-the-git-branch-with-colours-in-bash-prompt)
+
+dans ```~/.bashrc``` ajoutez
+
+```bash
+parse_git_branch() {
+     git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+}
+export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
+```
