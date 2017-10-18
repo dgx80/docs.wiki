@@ -7,6 +7,13 @@ echo "string"
 echo -n "string"
 
 ```
+## add color in output
+
+pour le output
+https://siongui.github.io/2016/02/18/makefile-echo-color-output/
+
+pour les couleurs
+https://misc.flogisoft.com/bash/tip_colors_and_formatting
 
 # Environment
 
@@ -172,6 +179,3 @@ parse_git_branch() {
 }
 export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
 ```
-
-# add color in script
-https://siongui.github.io/2016/02/18/makefile-echo-color-output/
