@@ -36,8 +36,14 @@ id root
 
 * copier remote server to local machine, rouler cette commande de votre poste
 ```
-scp blabla.hostname.com:/var/www/mon_site/test.log /c/web/mon_site/test.log
+scp -r -p blabla.hostname.com:/var/www/mon_site/test.log /c/web/mon_site/test.log
 ````
+
+* envoyer un fichier sur un server remote
+```
+scp -r -p /c/web/mon_site/test.log blabla.hostname.com:/var/www/mon_site/test.log
+````
+
 
 * pour se promener dans un gros fichier utiliser la commande, ca s'utilise comme vim
 
