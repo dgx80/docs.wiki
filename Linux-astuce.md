@@ -72,6 +72,17 @@ tail -f /path/thefile.log
 sed '4,7 d' test.txt
 ```
 
+* get d'une colonne 
+```bash
+
+ls -la | awk {'print $3'}
+
+root
+root
+root
+root
+
+```
 # Processus
 
 * voir les process
