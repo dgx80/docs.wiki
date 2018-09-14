@@ -203,3 +203,10 @@ export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
 ```bash
 sudo -u www-data echo patate 1> >(sudo -u www-data tee -a /var/log/monfichier.log) 2> >(sudo -u www-data tee -a /var/log/monfichier_err.log)
 ```
+
+## Path courant
+Dans un script pour avoir le path courant
+
+```
+$(dirname $(realpath $0))
+```
