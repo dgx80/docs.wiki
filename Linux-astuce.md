@@ -208,5 +208,11 @@ sudo -u www-data echo patate 1> >(sudo -u www-data tee -a /var/log/monfichier.lo
 Dans un script pour avoir le path courant
 
 ```
+#ceci donne un path réel alors si je suis dans un lien symbolique ca va changer le contexte
+# /home/user/dev/scripts/
 $(dirname $(realpath $0))
+# ceci va donner le path pour ce rendre a l'endroit
+# exemple si je call le script dans mon projet ca retourne
+# vendor/cie/proj/scripts
+$(dirname $0)
 ```
