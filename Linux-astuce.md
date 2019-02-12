@@ -1,3 +1,7 @@
+# Service
+output d'un service
+sudo journalctl -fu service_name
+
 # Output
 
 ```bash
