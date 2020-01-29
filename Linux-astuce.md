@@ -220,3 +220,11 @@ $(dirname $(realpath $0))
 # vendor/cie/proj/scripts
 $(dirname $0)
 ```
+
+# TAR
+pour unzipper un *.tar.gz en une passe
+
+```bash
+# le contenu sera dans /tmp/myname/s
+tar -C /tmp/myname -zxvf /tmp/myfile.tar.gz
+```
