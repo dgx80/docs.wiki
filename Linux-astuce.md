@@ -219,6 +219,9 @@ $(dirname $(realpath $0))
 # exemple si je call le script dans mon projet ca retourne
 # vendor/cie/proj/scripts
 $(dirname $0)
+
+# solution ultime pour le path du script courant
+currentPath=$(dirname "${BASH_SOURCE[0]}")
 ```
 
 # TAR
