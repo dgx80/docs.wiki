@@ -3,6 +3,9 @@
 https://www.tutorialspoint.com/unix/if-fi-statement.htm
 [site francais pour le bash](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/afficher-et-manipuler-des-variables)
 
+# Commentaire personelle
+J'utilise uniquement le Bash script et non le shell script, alors tout ce qui n'est pas compatible je le kick out de cette documentation
+
 # Header
 
 Ici le ```set -e``` veut dire que le script retourne une erreur si jamais une commande intercepte une erreur. Donc le script est aborted et retourne 1
@@ -150,9 +153,16 @@ info "success message"
 * pour inclure un script dans un autre [reference](http://stackoverflow.com/questions/17530141/how-to-include-a-file-containing-variables-in-a-shell-script)
 
 ```bash
-#include this script
-. ./library.sh
+source toto.sh
 ```
+
+## Include relatif
+
+Pour include avec le path reel a partir du script courant pour éviter des erreurs de context
+```bash
+source $(dirname "${BASH_SOURCE[0]}")/core.lib.mysql.sh
+```
+
 
 # Variable
 
