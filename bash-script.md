@@ -99,20 +99,44 @@ my_function "salut"
 * on initialise des variables de couleurs
 
 ```sh
-red=`tput setab 1`
-green=`tput setab 2`
-#utiliser pour remettre le style normal après la coloration
-reset=`tput sgr0`
+NC='\e[0m' # No Color
+WHITE='\e[1;37m'
+BLACK='\e[0;30m'
+BLUE='\e[0;34m'
+LIGHT_BLUE='\e[1;34m'
+GREEN='\e[0;32m'
+LIGHT_GREEN='\e[1;32m'
+CYAN='\e[0;36m'
+LIGHT_CYAN='\e[1;36m'
+RED='\e[0;31m'
+LIGHT_RED='\e[1;31m'
+PURPLE='\e[0;35m'
+LIGHT_PURPLE='\e[1;35m'
+BROWN='\e[0;33m'
+YELLOW='\e[1;33m'
+GRAY='\e[0;30m'
+LIGHT_GRAY='\e[0;37m'
+
+# Background
+On_Black='\033[40m'       # Black
+On_Red='\033[41m'         # Red
+On_Green='\033[42m'       # Green
+On_Yellow='\033[43m'      # Yellow
+On_Blue='\033[44m'        # Blue
+On_Purple='\033[45m'      # Purple
+On_Cyan='\033[46m'        # Cyan
+On_White='\033[47m'       # White
+
 ```
 * voici des fonctions qui écris des messages colorés
 
 ```sh
 alert() {
-    echo ${red}$1${reset}
+    echo ${RED}$1${NC}
 }
 
 info() {
-    echo ${green}$1${reset}
+    echo ${GREEN}$1${NC}
 }
 
 alert "alert message"
