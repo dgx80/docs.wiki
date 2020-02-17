@@ -190,3 +190,12 @@ else
     echo "no"
 fi
 ```
+
+# Boucle for
+
+```bash
+for element in ${myArray}
+do
+   echo "$element"
+done
+```
