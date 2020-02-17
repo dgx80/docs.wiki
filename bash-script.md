@@ -161,6 +161,12 @@ info "success message"
 ```bash
 result=$(cat file.txt)
 ```
+## Array
+
+```
+strArgs="1 2 3 4 5"
+declare -a myarray=($strArgs)
+```
 
 # Valider les permissions
 
