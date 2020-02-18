@@ -10,7 +10,6 @@ J'utilise uniquement le Bash script et non le shell script, alors tout ce qui n'
 
 Ici le ```set -e``` veut dire que le script retourne une erreur si jamais une commande intercepte une erreur. Donc le script est aborted et retourne 1
 
-
 ```sh
 
 #!/bin/sh
@@ -200,4 +199,13 @@ for element in ${myArray}
 do
    echo "$element"
 done
+```
+# Debug
+
+print last line in the callstack
+
+```bash
+debug() {
+  echo "${BASH_SOURCE[1]##*/}:${FUNCNAME[1]}[${BASH_LINENO[0]}]" > /dev/tty
+}
 ```
