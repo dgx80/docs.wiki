@@ -178,10 +178,18 @@ declare -a myarray=($strArgs)
 # count
 count=${#myarray[@]}
 
+#dynamic array 
 ARRAY=()
 ARRAY+=('foo')
 ARRAY+=('bar')
 
+#get in a function
+function list.get()
+{
+    echo "${ARRAY[*]}"
+}
+# output as string
+echo $(list.get)
 ```
 
 # Valider les permissions
