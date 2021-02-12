@@ -177,6 +177,11 @@ strArgs="1 2 3 4 5"
 declare -a myarray=($strArgs)
 # count
 count=${#myarray[@]}
+
+ARRAY=()
+ARRAY+=('foo')
+ARRAY+=('bar')
+
 ```
 
 # Valider les permissions
