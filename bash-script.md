@@ -222,3 +222,15 @@ debug() {
   echo "${BASH_SOURCE[1]##*/}:${FUNCNAME[1]}[${BASH_LINENO[0]}]" > /dev/tty
 }
 ```
+
+# String
+
+## replace
+https://stackoverflow.com/questions/13210880/replace-one-substring-for-another-string-in-shell-script
+```
+#!/bin/bash
+firstString="I love Suzi and Marry"
+secondString="Sara"
+echo "${firstString/Suzi/$secondString}"    
+# prints 'I love Sara and Marry'
+```
