@@ -213,6 +213,15 @@ do
    echo "$element"
 done
 ```
+## Loop file in a directory
+
+```bash
+for file in /var/log/*.log
+do
+    echo $file
+    source $file
+done
+```
 # Debug
 
 print last line in the callstack
