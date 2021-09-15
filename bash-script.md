@@ -159,7 +159,8 @@ source toto.sh
 
 Pour include avec le path reel a partir du script courant pour éviter des erreurs de context
 ```bash
-source $(dirname "${BASH_SOURCE[0]}")/core.lib.mysql.sh
+REAL_PATH="$(realpath ${BASH_SOURCE[0]})"
+CURRENT_PATH="$(dirname $REAL_PATH)"
 ```
 
 
