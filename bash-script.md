@@ -235,6 +235,9 @@ debug() {
 
 # String
 
+## plusieurs astuce
+https://hackaday.com/2022/01/26/linux-fu-bash-strings/
+
 ## replace
 https://stackoverflow.com/questions/13210880/replace-one-substring-for-another-string-in-shell-script
 ```
